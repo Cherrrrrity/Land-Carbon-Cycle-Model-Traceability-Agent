@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ai-trace"
+version = "0.1.0"
+description = "Data contracts and source evidence for carbon cycle traceability analysis"
+requires-python = ">=3.11"
+dependencies = ["pydantic>=2.11,<3", "numpy>=1.26,<3"]
+readme = "README.md"
+
+[project.optional-dependencies]
+fortran = ["fparser>=0.2.5,<0.3"]
+
+[project.scripts]
+ai-trace = "ai_trace.cli:main"
